@@ -1,0 +1,5 @@
+Source: https://github.com/morluto/rea
+Package: rea-agents
+Version: 6.10.1
+Tag: rea-agents-6.10.1
+Skill: .agents/skills/reverse-engineer-anything

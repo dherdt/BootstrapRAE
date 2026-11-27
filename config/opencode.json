@@ -1,0 +1,28 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "autoupdate": false,
+  "share": "disabled",
+  "skills": {
+    "paths": ["/opt/opencode/skills"]
+  },
+  "mcp": {
+    "rea": {
+      "type": "local",
+      "command": ["/usr/local/bin/rea", "mcp"],
+      "enabled": true,
+      "environment": {
+        "REA_BROWSER_EXECUTABLE": "/usr/bin/chromium",
+        "REA_BROWSER_NO_SANDBOX": "true"
+      }
+    }
+  },
+  "permission": {
+    "edit": "allow",
+    "bash": "allow",
+    "webfetch": "allow",
+    "external_directory": {
+      "/workspace/**": "allow",
+      "*": "ask"
+    }
+  }
+}

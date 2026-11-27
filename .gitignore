@@ -1,0 +1,13 @@
+.env
+*.tgz
+*.tar
+*.tar.gz
+node_modules/
+**/node_modules/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/dist/
+**/.vite/
+*.log
+.DS_Store
