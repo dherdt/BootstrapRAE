@@ -57,8 +57,7 @@ docker compose build
 docker compose up -d
 docker compose logs -f
 ```
-Open: [http://127.0.0.1:4096/](http://127.0.0.1:4096/)
-Open: **http://127.0.0.1:4096/**
+Open: **[http://127.0.0.1:4096/](http://127.0.0.1:4096/)**
 
 Login:
 
